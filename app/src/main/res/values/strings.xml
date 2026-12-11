@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AHMED MOVIES</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_movies">Movies</string>
+    <string name="nav_series">Series</string>
+    <string name="nav_anime">Anime</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_history">History</string>
+
+    <string name="search_hint">Search movies, series, or anime...</string>
+    <string name="watch_now">Watch Free Inside App</string>
+    <string name="unavailable_title">No Official Free Stream Available</string>
+    <string name="unavailable_message">This title is currently not available through an official free embeddable source. You can save it to Favorites to check later.</string>
+    <string name="add_favorite">Add to Favorites</string>
+    <string name="remove_favorite">Remove from Favorites</string>
+    <string name="added_to_favorites">Added to Favorites</string>
+    <string name="removed_from_favorites">Removed from Favorites</string>
+    <string name="badge_free_official">Official Free Stream</string>
+    <string name="badge_info_only">Info Only • No Free Source</string>
+    <string name="section_featured">Featured Free &amp; Official</string>
+    <string name="section_catalog">Explore Catalog</string>
+    <string name="empty_favorites">No saved titles in Favorites yet.</string>
+    <string name="empty_history">Your watch history is empty.</string>
+    <string name="empty_search">Type a movie, series, or anime name to start smart search.</string>
+    <string name="no_results">No matching titles found.</string>
+    <string name="clear_history">Clear History</string>
+    <string name="lang_switch">عربي</string>
+    <string name="source_label">Official Source: %1$s</string>
+</resources>

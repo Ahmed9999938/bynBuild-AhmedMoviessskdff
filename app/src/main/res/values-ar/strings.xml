@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AHMED MOVIES</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_movies">الأفلام</string>
+    <string name="nav_series">المسلسلات</string>
+    <string name="nav_anime">الأنمي</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_history">السجل</string>
+
+    <string name="search_hint">ابحث عن فيلم أو مسلسل أو أنمي...</string>
+    <string name="watch_now">مشاهدة مجانية داخل التطبيق</string>
+    <string name="unavailable_title">لا يتوفر مصدر مجاني رسمي حالياً</string>
+    <string name="unavailable_message">هذا العمل غير متاح حالياً عبر مصدر بث مجاني رسمي يسمح بالتشغيل داخل التطبيق. يمكنك إضافته إلى المفضلة لمتابعته لاحقاً.</string>
+    <string name="add_favorite">إضافة للمفضلة</string>
+    <string name="remove_favorite">إزالة من المفضلة</string>
+    <string name="added_to_favorites">تمت الإضافة إلى المفضلة</string>
+    <string name="removed_from_favorites">تمت الإزالة من المفضلة</string>
+    <string name="badge_free_official">بث مجاني رسمي</string>
+    <string name="badge_info_only">معلومات فقط • لا يتوفر بث مجاني</string>
+    <string name="section_featured">أعمال مجانية رسمية مختارة</string>
+    <string name="section_catalog">تصفح المحتوى</string>
+    <string name="empty_favorites">لا توجد أعمال محفوظة في المفضلة بعد.</string>
+    <string name="empty_history">سجل المشاهدة فارغ حالياً.</string>
+    <string name="empty_search">اكتب اسم الفيلم أو المسلسل أو الأنمي لبدء البحث الذكي.</string>
+    <string name="no_results">لم يتم العثور على نتائج مطابقة.</string>
+    <string name="clear_history">مسح السجل</string>
+    <string name="lang_switch">EN</string>
+    <string name="source_label">المصدر الرسمي: %1$s</string>
+</resources>
